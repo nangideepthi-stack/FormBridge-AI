@@ -1,0 +1,13 @@
+SAMPLE APPLICATION FORM - NON-OFFICIAL TEST DATA
+
+Applicant Name:
+Date of Birth:
+Address:
+Mobile Number:
+Email Address:
+PIN Code:
+Gender:
+Identity Proof:
+Address Proof:
+
+This text is a synthetic test fixture only. It is not an official government form.

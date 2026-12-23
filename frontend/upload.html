@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Upload Form - FormBridge AI</title><link rel="stylesheet" href="css/style.css"></head><body>
+<main class="container"><div class="dashboard-grid"><div id="side"></div><section><h1>Upload a government form</h1><div id="upload-alert"></div>
+<form id="upload-form"><label class="dropzone" id="dropzone" for="file"><strong>Choose or drop a PDF, JPG, or PNG</strong><p id="file-name">Maximum file size: 10 MB</p><input id="file" name="file" type="file" accept=".pdf,.jpg,.jpeg,.png" hidden required></label>
+<div class="form-group" style="margin-top:18px"><label for="language">Preferred language</label><select class="input" id="language" name="language"><option value="en">English</option><option value="te">Telugu</option><option value="hi">Hindi</option><option value="ta">Tamil</option><option value="kn">Kannada</option><option value="ml">Malayalam</option></select></div>
+<label class="consent"><input id="consent" type="checkbox" required><span>I consent to temporary processing of this document for OCR and form analysis. I understand this is guidance, not official submission or approval.</span></label>
+<button class="btn btn-primary">Upload and Continue</button></form></section></div></main>
+<script src="js/script.js"></script><script src="js/upload.js"></script><script>renderNav(true);document.getElementById("side").innerHTML=sidebar("upload")</script></body></html>

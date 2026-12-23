@@ -1,0 +1,9 @@
+.env
+*.pyc
+__pycache__/
+.venv/
+uploads/*
+!uploads/.gitkeep
+*.db
+test.db
+node_modules/

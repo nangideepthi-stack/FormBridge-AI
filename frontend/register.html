@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Register - FormBridge AI</title><link rel="stylesheet" href="css/style.css"></head><body>
+<main class="auth-wrap"><form class="auth-card" onsubmit="register(event)"><h1>Create account</h1>
+<div id="auth-alert" class="alert"></div><div class="form-group"><label for="name">Full name</label><input class="input" id="name" name="name" minlength="2" required></div>
+<div class="form-group"><label for="email">Email</label><input class="input" id="email" name="email" type="email" required></div>
+<div class="form-group"><label for="password">Password</label><input class="input" id="password" name="password" type="password" minlength="8" required></div>
+<div class="form-group"><label for="language">Preferred language</label><select class="input" id="language" name="language"><option value="en">English</option><option value="te">Telugu</option><option value="hi">Hindi</option><option value="ta">Tamil</option><option value="kn">Kannada</option><option value="ml">Malayalam</option></select></div>
+<button class="btn btn-primary" style="width:100%">Create Account</button><p>Already registered? <a href="login.html" style="color:var(--primary);font-weight:700">Login</a></p></form></main>
+<script src="js/script.js"></script><script src="js/auth.js"></script><script>renderNav(false)</script></body></html>
