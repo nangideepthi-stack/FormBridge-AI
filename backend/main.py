@@ -42,6 +42,11 @@ app.include_router(document_routes.router)
 app.include_router(voice_routes.router)
 
 
+@app.get("/")
+def home():
+    return {"message": "FormBridge AI backend is running"}
+
+
 @app.get("/api/health")
 def health():
     return {"status": "ok", "app": settings.app_name}
